@@ -1,62 +1,32 @@
-# 👋 Bem-vindo ao meu perfil do GitHub!
+<img src="assets/banner.svg" width="100%" alt="Deivid Peres, desenvolvedor full stack">
 
-## 🚀 Sobre Mim
-Fala! Eu sou o Deivid Peres, desenvolvedor **Fullstack JavaScript** com foco em aplicações web modernas.
+Desenvolvo sistemas de gestão e automação para web, desktop e mobile, do banco de dados à interface. Sou formado em Sistemas de Informação pela Estácio.
 
-Tenho experiência prática construindo projetos com **React, Node.js e PostgreSQL**, além de trabalhar com **WordPress, Elementor e WooCommerce** para soluções rápidas e escaláveis.
+<a href="https://www.linkedin.com/in/deivid-peres-5169001a1/"><img src="assets/linkedin.svg" height="44" alt="Conversar no LinkedIn"></a>
+<a href="mailto:deivideduardoperes@gmail.com"><img src="assets/email.svg" height="44" alt="Enviar e-mail"></a>
 
-Atuo criando interfaces performáticas, APIs robustas e integrações inteligentes — sempre buscando código limpo e soluções eficientes.
+## Projetos
 
-- 💻 Atualmente focado em projetos próprios e evolução contínua
-- ⚙️ Stack principal: React, Node.js, TypeScript e PostgreSQL
-- 🤖 Explorando automações e agentes de IA (como o SyntraAI)
-- 📫 Contato: **deivideduardoperes@gmail.com**
+<a href="https://github.com/deivid01/A3_Manager"><img src="assets/a3-manager.svg" width="100%" alt="A3 Manager: locações, vendas e estoque em um só sistema, que segue funcionando sem internet"></a>
 
----
+**[A3 Manager](https://github.com/deivid01/A3_Manager)** é um sistema de gestão para uma locadora de equipamentos de construção. Grava os dados localmente e sincroniza com o servidor quando há conexão. Feito com Electron, React, TypeScript e PostgreSQL.
 
-## 🧠 Tecnologias
+<br>
 
-<div style="display: inline_block"><br>
-  <img align="center" alt="HTML" height="70" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg">
-  <img align="center" alt="CSS" height="70" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg">
-  <img align="center" alt="JavaScript" height="70" width="70" src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-plain.svg">
-  <img align="center" alt="TypeScript" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/typescript/typescript-original.svg" />
-  <img align="center" alt="React" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/react/react-original.svg"/>
-  <img align="center" alt="NodeJS" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/nodejs/nodejs-original.svg"/>
-  <img align="center" alt="PostgreSQL" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/postgresql/postgresql-original.svg"/>
-  <img align="center" alt="Git" height="70" width="70" src="https://cdn.jsdelivr.net/gh/devicons/devicon/icons/git/git-original.svg">
-</div>
+<a href="https://github.com/deivid01/SyntraAI_LocalAI_Agent"><img src="assets/syntra-ai.svg" width="100%" alt="Syntra AI: um agente de IA que roda no seu computador, conversa e executa tarefas no sistema"></a>
 
----
+**[Syntra AI](https://github.com/deivid01/SyntraAI_LocalAI_Agent)** usa modelos locais via Ollama, aprende com seus arquivos e transforma pedidos em ações no computador. Feito com Electron, React e TypeScript.
 
-## 🔥 Projetos Destacados
+## Tecnologias
 
-[![SyntraAI - Local AI Agent](https://github-readme-stats.vercel.app/api/pin/?username=deivid01&repo=SyntraAI_LocalAI_Agent&theme=tokyonight)](https://github.com/deivid01/SyntraAI_LocalAI_Agent)
+**Interface**
 
-[![Gacha System](https://github-readme-stats.vercel.app/api/pin/?username=deivid01&repo=GachaSystem&theme=tokyonight)](https://github.com/deivid01/GachaSystem)
+<img src="assets/tech-typescript.svg" height="38" alt="TypeScript"> <img src="assets/tech-react.svg" height="38" alt="React"> <img src="assets/tech-vuedotjs.svg" height="38" alt="Vue"> <img src="assets/tech-tailwindcss.svg" height="38" alt="Tailwind CSS">
 
-[![Info Movies - TMDB](https://github-readme-stats.vercel.app/api/pin/?username=deivid01&repo=Info-Movies&theme=tokyonight)](https://github.com/deivid01/Info-Movies)
+**Servidor e dados**
 
-[![WeatherApp](https://github-readme-stats.vercel.app/api/pin/?username=deivid01&repo=WeatherApp&theme=tokyonight)](https://github.com/deivid01/WeatherApp)
+<img src="assets/tech-nodedotjs.svg" height="38" alt="Node.js"> <img src="assets/tech-postgresql.svg" height="38" alt="PostgreSQL"> <img src="assets/tech-prisma.svg" height="38" alt="Prisma">
 
----
+**Desktop e mobile**
 
-## 📊 Estatísticas do GitHub
-
-[![GitHub stats](https://github-readme-stats.vercel.app/api?username=deivid01&show_icons=true&theme=tokyonight)](https://github.com/deivid01)
-
-[![Top Linguagens](https://github-readme-stats.vercel.app/api/top-langs/?username=deivid01&layout=compact&theme=tokyonight&card_width=470px)](https://github.com/deivid01)
-
----
-
-## 📬 Contato
-
-<div> 
-  <a href="mailto:deivideduardoperes@gmail.com">
-    <img src="https://img.shields.io/badge/-Gmail-%23333?style=for-the-badge&logo=gmail&logoColor=white">
-  </a>
-  
-  <a href="https://www.linkedin.com/in/deivid-peres-5169001a1/" target="_blank">
-    <img src="https://img.shields.io/badge/-LinkedIn-%230077B5?style=for-the-badge&logo=linkedin&logoColor=white">
-  </a> 
-</div>
+<img src="assets/tech-electron.svg" height="38" alt="Electron"> <img src="assets/tech-tauri.svg" height="38" alt="Tauri"> <img src="assets/tech-kotlin.svg" height="38" alt="Kotlin"> <img src="assets/tech-dotnet.svg" height="38" alt="C# e .NET"> <img src="assets/tech-rust.svg" height="38" alt="Rust">
