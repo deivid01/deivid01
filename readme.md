@@ -7,6 +7,12 @@ Desenvolvo sistemas de gestão e automação para web, desktop e mobile, do banc
 
 ## Projetos
 
+<a href="https://github.com/deivid01/salina_power_bi"><img src="assets/salina-bi.svg" width="100%" alt="Salina BI: vendas, metas e finanças de uma rede de supermercados em um só painel"></a>
+
+**[Salina BI](https://github.com/deivid01/salina_power_bi)** é o painel de gestão de uma rede de supermercados. Lê os dados do ERP sem alterá-los e compara lojas e períodos em vendas, metas, quebras, despesas e indicadores financeiros. Feito com Next.js, React, TypeScript, PostgreSQL e Oracle.
+
+<br>
+
 <a href="https://github.com/deivid01/A3_Manager"><img src="assets/a3-manager.svg" width="100%" alt="A3 Manager: locações, vendas e estoque em um só sistema, que segue funcionando sem internet"></a>
 
 **[A3 Manager](https://github.com/deivid01/A3_Manager)** é um sistema de gestão para uma locadora de equipamentos de construção. Grava os dados localmente e sincroniza com o servidor quando há conexão. Feito com Electron, React, TypeScript e PostgreSQL.
