@@ -17,6 +17,12 @@ Desenvolvo sistemas de gestão e automação para web, desktop e mobile, do banc
 
 **[Syntra AI](https://github.com/deivid01/SyntraAI_LocalAI_Agent)** usa modelos locais via Ollama, aprende com seus arquivos e transforma pedidos em ações no computador. Feito com Electron, React e TypeScript.
 
+<br>
+
+<a href="https://github.com/deivid01/salina_new_site"><img src="assets/salina.svg" width="100%" alt="Salina: o site de uma rede de supermercados, com ofertas que saem do ar na data certa"></a>
+
+**[Salina Supermercados](https://github.com/deivid01/salina_new_site)** é o site institucional de uma rede de supermercados do interior de São Paulo, com jornal de ofertas digital e um painel para a equipe publicar o conteúdo. Feito com Next.js, React, TypeScript e PostgreSQL.
+
 ## Tecnologias
 
 **Interface**
